@@ -1,7 +1,23 @@
-# Muhammad Rizwan — Portfolio
+# Muhammad Rizwan — personal site
 
-A responsive portfolio site built from the supplied résumé.
+One page. Three files. No build step, no framework, no tracking.
 
-Open `index.html` in a browser to view the page. The site uses plain HTML, CSS and JavaScript and has no build step. Google Fonts are loaded when available, with system fallbacks.
+```
+index.html   the page
+styles.css   warm-dark, single amber accent, welded hard borders, IBM Plex Mono
+script.js    everything that moves — clocks, honest counters, github (public), note box
+```
 
-The ambient network, cursor, scroll indicator and staged content entrances are inspired by the AbdulRahman portfolio in the sibling `AbdulRahman` folder. The content and visual motifs here are specific to Muhammad Rizwan. Experience details and metrics come from the supplied résumé; diagrams are illustrative, not depictions of proprietary architecture. No LinkedIn link is used.
+## What is real on it
+
+- Dubai clock ticks every second; the "today's status" line is guessed from that clock and says so.
+- "your visits" is the one counter on this site — per-browser, via localStorage. Nobody else is counted.
+- GitHub numbers are fetched from the public API and degrade honestly ("rate-limited" rather than fake numbers).
+- The note box posts straight to the owner's inbox (formsubmit.co); if the service is down it falls back to opening the visitor's mail app, pre-filled.
+- The pipe diagram is a hand-drawn sketch, not real topology (NDAs own the exact one).
+
+## What is deliberately absent
+
+No analytics, no cookies beyond the visit counter, no gradients/glow/blur/particle canvases, no scroll-reveal choreography, no custom cursor, no numbered section kickers, no stock marketing voice. Third-party font from Google Fonts; everything else is first-party.
+
+Accessibility: skip link, real headings and labels, keyboard-open `<details>` rows, focus-visible outlines, `prefers-reduced-motion` respected.
